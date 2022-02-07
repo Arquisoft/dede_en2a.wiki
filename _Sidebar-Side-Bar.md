@@ -2,3 +2,4 @@
 [[Meeting 07 02 2022]]
 
 ## Architectural Decision Records.
+[[ADR #0: Template]]
