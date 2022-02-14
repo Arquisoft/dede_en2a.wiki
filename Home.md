@@ -1,8 +1,8 @@
-# Meeting Minutes:
+# Meeting Minutes
 * [[Meeting 07 02 2022]]
 * [[Meeting 14 02 2022]]
 
-# Architectural Decision Records:
+# Architectural Decision Records
 * [[ADR #0: Template]]
 * [[ADR #1: Backend Programming Language]]
 * [[ADR #2: IDE]]
