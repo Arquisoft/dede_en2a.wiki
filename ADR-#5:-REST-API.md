@@ -10,7 +10,7 @@ We need a Rest API that works just fine.
 
 ## Decision
 
-We are using Express as the REST API.
+We are using [Express](https://expressjs.com/es/) as the REST API.
 
 ## Consequences
 
