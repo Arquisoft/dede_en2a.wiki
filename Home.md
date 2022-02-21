@@ -11,3 +11,4 @@
 * [[ADR #4: Backend Programming Language]]
 * [[ADR #5: Rest API]] 
 * [[ADR #6: Backend framework]]
+* [[ADR #7: Diagrams tool]]
