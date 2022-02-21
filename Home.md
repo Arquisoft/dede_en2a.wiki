@@ -5,7 +5,7 @@
 
 # Architectural Decision Records
 * [[ADR #0: Template]]
-* [[[ Deprecated ] ADR #1: Backend Programming Language]]
+* [[ADR #1: Backend Programming Language]]
 * [[ADR #2: IDE]]
 * [[ADR #3: DB to be used]]
 * [[ADR #4: Backend Programming Language]]
