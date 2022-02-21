@@ -8,7 +8,7 @@
 * [[ADR #1: Backend Programming Language]]
 * [[ADR #2: IDE]]
 * [[ADR #3: DB to be used]]
-* [[ADR #4: Backend Programming Language]]
+* ~~[[ADR #4: Backend Programming Language]]~~
 * [[ADR #5: REST API]]
 * [[ADR #6: Backend framework]]
 * [[ADR #7: Diagrams tool]]
