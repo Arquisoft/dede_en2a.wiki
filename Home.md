@@ -12,4 +12,4 @@
 * [[ADR #5: Rest API]] 
 * [[ADR #6: Backend framework]]
 * [[ADR #7: Diagrams tool]]
-* [[https://github.com/Arquisoft/dede_en2a/wiki/ADR-%238:-MongoDB-API-for-JS]]
+* [[ADR #8: MongoDB API for JS]]
