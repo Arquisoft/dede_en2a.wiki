@@ -12,3 +12,4 @@
 * [[ADR #5: REST API]]
 * [[ADR #6: Backend framework]]
 * [[ADR #7: Diagrams tool]]
+* [[ADR #8: MongoDB API for JS]]
