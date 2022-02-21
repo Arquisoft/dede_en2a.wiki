@@ -10,7 +10,7 @@ We need a Backend Programming Language that all of us can work with. It must giv
 
 ## Decision
 
-We decided to go for Typescript for the whole application.
+We decided to go for [Typescript](https://www.typescriptlang.org/) for the whole application.
 
 ## Consequences
 
