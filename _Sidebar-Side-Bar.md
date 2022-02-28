@@ -15,4 +15,4 @@
 * [[ADR #6: Backend framework]]
 * [[ADR #7: Diagrams tool]]
 * [[ADR #8: MongoDB API for JS]]
-* [[ADR #8: Code formatter]]
+* [[ADR #9: Code formatter]]
