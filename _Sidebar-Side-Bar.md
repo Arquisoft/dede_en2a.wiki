@@ -3,6 +3,7 @@
 * [[Meeting 14 02 2022]]
 * [[Meeting 21 02 2022]]
 * [[Meeting 23 02 2022]]
+* [[Meeting 28 02 2022]]
 
 ## Architectural Decision Records.
 * [[ADR #0: Template]]
@@ -14,3 +15,4 @@
 * [[ADR #6: Backend framework]]
 * [[ADR #7: Diagrams tool]]
 * [[ADR #8: MongoDB API for JS]]
+* [[ADR #8: Code formatter]]
