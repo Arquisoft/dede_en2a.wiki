@@ -21,5 +21,6 @@
 * [[ADR #8: MongoDB API for JS]]
 * [[ADR #9: Code formatter]]
 * [[ADR #10: Carrier API]]
-* [[ADR #10: Carrier API]]
-* [[ADR #10: Carrier API]]
+* [[ADR #11: Bing Maps (Static)]]
+* [[ADR #12: Geoapify (Dynamic)]]
+* [[ADR #13: Application hosting]]
