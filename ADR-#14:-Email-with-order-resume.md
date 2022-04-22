@@ -6,7 +6,7 @@ Accepted
 
 ## Context
 
-We wanted to send an email to the user after an order was created with the order information.
+We want a functionality that will send an email to the user after an order is created with the order information on it.
 
 ## Decision
 
@@ -18,4 +18,4 @@ This approach was working on develop mode but when sending to production there w
 
 Then we tried creating a PDF dynamically, mostly the same way than before but storing it and afterwards sending it but we weren't capable of taking an exisiting file and attach it to the email so we had to deprecate that option too.
 
-Finally, as it isn't a requierement we send the email and at the end of it, the order resume in plain html is shown, therefore the user gets the information of the order as we wanted, eventhough is not the best approach, the final goal is met
+Finally, as it isn't one of the requierement, we send the email and at the end of it, the order resume in plain html is shown, therefore the user gets the information of the order as we wanted, eventhough is not the best approach, the final goal is met
