@@ -26,3 +26,4 @@
 * [[ADR #11: Bing Maps (Static)]]
 * [[ADR #12: Geoapify (Dynamic)]]
 * [[ADR #13: Application hosting]]
+* [[ADR #14: Email with order resume]]
