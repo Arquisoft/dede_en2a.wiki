@@ -18,4 +18,6 @@ This approach was working on develop mode but when sending to production there w
 
 Then we tried creating a PDF dynamically, mostly the same way than before but storing it and afterwards sending it but we weren't capable of taking an exisiting file and attach it to the email so we had to deprecate that option too.
 
-Finally, as it isn't one of the requierement, we send the email and at the end of it, the order resume in plain html is shown, therefore the user gets the information of the order as we wanted, eventhough is not the best approach, the final goal is met
+After all tahat, as it isn't one of the requierement, we decided to send the email and at the end of it, the order resume in plain html is shown, therefore the user gets the information of the order as we wanted, eventhough is not the best approach, the final goal is met.
+
+Finally, as at midterm, the email sending API stopped working without any apparental reason. So we manage to create a button, and when clicked, through a http request, a PDF with the resume of the order is shown to the user
